@@ -1,4 +1,4 @@
-# 
+# Instantáneo sandwich attack bot flujo de trabajo para Mac OS | VIP sandwich attack bot flujo de trabajo para PC Windows. Con análisis de volumen y indexación de blockchain — optimizado para el máximo rendimiento en cada plataforma.
 
 
 
